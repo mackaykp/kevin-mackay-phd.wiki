@@ -28,6 +28,7 @@ summary(cars)
 You can also embed plots, for example:
 
 ![](images/pressure-1.png)
+![Point graph showing an exponential increase in pressure as temperature rises](images/pressure-1.png)
 
 Note that the `echo = FALSE` parameter was added to the code chunk to
 prevent printing of the R code that generated the plot.
